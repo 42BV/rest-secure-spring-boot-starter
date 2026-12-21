@@ -53,7 +53,7 @@
 
         <!-- Dependency overrides for OWASP fixes -->
         <!-- Spring Boot 4.1.1 manages Tomcat 11.0.24, which is still affected by the CVEs fixed in Tomcat 11.0.25. -->
-        <tomcat.version>11.0.26</tomcat.version>
+        <tomcat.version>11.0.29</tomcat.version>
         <!-- Spring Boot 4.1.1 manages Jackson 3.1.5, which is still affected by CVE-2026-68497, CVE-2026-68498,
              CVE-2026-83557 and CVE-2026-19032 (all fixed in Jackson 3.1.6). -->
         <jackson-bom.version>3.1.6</jackson-bom.version>
